@@ -20,7 +20,7 @@
     },
     "require-dev": {
         "league/oauth2-client": "^2.7",
-        "flarum/phpstan": "*"
+        "flarum/phpstan": "^2.0.2"
     },
     "minimum-stability": "beta",
     "prefer-stable": true,
